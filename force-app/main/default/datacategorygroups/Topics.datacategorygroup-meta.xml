@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCategoryGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <dataCategory>
+        <name>All</name>
+        <label>All</label>
+        <dataCategory>
+            <name>Academics</name>
+            <label>Academics</label>
+        </dataCategory>
+        <dataCategory>
+            <name>Student_Services_Support</name>
+            <label>Student Services and Support</label>
+        </dataCategory>
+        <dataCategory>
+            <name>Enrollment_Admissions</name>
+            <label>Enrollment and Admissions</label>
+        </dataCategory>
+        <dataCategory>
+            <name>Technology_Platforms</name>
+            <label>Technology and Platforms</label>
+        </dataCategory>
+        <dataCategory>
+            <name>Communication</name>
+            <label>Communication</label>
+        </dataCategory>
+        <dataCategory>
+            <name>Records</name>
+            <label>Records</label>
+        </dataCategory>
+        <dataCategory>
+            <name>Testing</name>
+            <label>Testing</label>
+        </dataCategory>
+        <dataCategory>
+            <name>Staff</name>
+            <label>Staff</label>
+        </dataCategory>
+    </dataCategory>
+    <description>Topic categories for the enrollment knowledge base (staff procedures and student and family FAQs). Taken from the category tags in the Knowledge Base Articles document.</description>
+    <label>Topics</label>
+    <objectUsage>
+        <object>KnowledgeArticleVersion</object>
+    </objectUsage>
+</DataCategoryGroup>

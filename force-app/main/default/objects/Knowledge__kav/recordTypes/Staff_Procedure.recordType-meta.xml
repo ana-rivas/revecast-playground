@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Staff_Procedure</fullName>
+    <active>true</active>
+    <description>Internal procedures for staff only (Genius, i-Ready lookups, unblocking students, application holds). Publish to the Internal App channel only; never to the portal.</description>
+    <label>Staff Procedure</label>
+</RecordType>

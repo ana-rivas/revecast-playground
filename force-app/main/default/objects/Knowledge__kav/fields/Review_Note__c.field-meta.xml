@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Review_Note__c</fullName>
+    <description>Internal note for article authors explaining what must be checked or corrected before the article is published (for example, where it disagrees with the Best and Standard Practices document). Never shown on the portal. Origin: Build - Enrollment knowledge base (2026-12-15).</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Internal only. What needs fixing before this article is published. Clear it once resolved.</inlineHelpText>
+    <label>Review Note</label>
+    <length>2000</length>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>4</visibleLines>
+</CustomField>

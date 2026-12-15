@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Answer__c</fullName>
+    <description>Main body of the knowledge article: the step-by-step answer shown to staff, students and families. Used by Advisors, Records and Academic Support. Origin: Build - Enrollment knowledge base (2026-12-15). Read by staff search and the portal; the planned assistant bot will answer from this field.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The full answer or procedure. Use headings and numbered steps.</inlineHelpText>
+    <label>Answer</label>
+    <length>32768</length>
+    <trackHistory>false</trackHistory>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

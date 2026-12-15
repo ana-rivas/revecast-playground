@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Student_Family_FAQ</fullName>
+    <active>true</active>
+    <description>Answers written for students, parents and guardians. Published to the Internal App channel and the Customer (portal) channel so staff and portal users see the same answer.</description>
+    <label>Student and Family FAQ</label>
+</RecordType>
